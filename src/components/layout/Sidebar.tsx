@@ -8,7 +8,7 @@ export const Sidebar = ({
   data: TUser;
   setLinks: React.Dispatch<React.SetStateAction<string>>;
 }) => {
-  const { name, email, roluser } = data;
+  const { email, roluser } = data;
 
   const handleLink = (e: string) => {
     if (

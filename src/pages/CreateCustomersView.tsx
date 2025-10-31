@@ -1,4 +1,3 @@
-import { useNavigate, Link } from "react-router-dom";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -23,8 +22,6 @@ const schema = z.object({
 type FormValues = z.infer<typeof schema>;
 
 const CreateCustomersView = () => {
-  const navigate = useNavigate();
-
   const {
     register,
     handleSubmit,

@@ -1,11 +1,11 @@
 import {
   BarChart3,
   Calendar,
-  CreditCard,
+  // CreditCard,
   FileTerminal,
   LayoutDashboard,
   MessageSquare,
-  Package,
+  // Package,
   Settings,
   ShoppingBag,
   Users,

@@ -28,7 +28,8 @@ export const CreatedUser = () => {
     try {
       formData.rolId = Number(formData.rolId);
 
-      const { data } = await api.post(`/api/auth/register`, formData);
+      await api.post(`/api/auth/register`, formData);
+
       toast.success("Usuario creado con éxito");
       reset();
       //   console.log(data);
