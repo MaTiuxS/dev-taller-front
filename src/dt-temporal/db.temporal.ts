@@ -35,7 +35,7 @@ const menuitems = [
     label: "Usuarios",
     // count: "2.4k",
     subMenu: [
-      { id: "all-users", label: "Todos los Usuarios" },
+      { id: "users", label: "Todos los Usuarios" },
       { id: "roles", label: "Permisos " },
       { id: "createUser", label: "Crear usuario" },
     ],
@@ -45,11 +45,14 @@ const menuitems = [
     label: "Reservaciones",
     icon: ShoppingBag,
     subMenu: [
-      { id: "products", label: "Todos las Reservaciones" },
-      { id: "orders", label: "Órdenes" },
+      { id: "allReservations", label: "Todos las Reservaciones" },
+      { id: "createCustomer", label: "Crear cliente" },
+      { id: "createVehicle", label: "Crear Vehiculo" },
+      { id: "appointments", label: "Crear reservación" },
       { id: "customers", label: "Clientes" },
     ],
   },
+
   // {
   //   id: "inventory",
   //   icon: Package,

@@ -11,7 +11,16 @@ export const Sidebar = ({
   const { name, email, roluser } = data;
 
   const handleLink = (e: string) => {
-    if (e === "createUser" || e === "dashboard") {
+    if (
+      e === "createUser" ||
+      e === "dashboard" ||
+      e === "users" ||
+      e === "customers" ||
+      e === "createCustomer" ||
+      e === "createVehicle" ||
+      e === "appointments" ||
+      e === "allReservations"
+    ) {
       setLinks(e);
     }
   };
@@ -53,11 +62,11 @@ export const Sidebar = ({
                         {item.badge}
                       </span>
                     )}
-                    {item.count && (
+                    {/* {item.count && (
                       <span className="px-2 py-1 text-xs bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 rounded-full">
                         {item.count}
                       </span>
-                    )}
+                    )} */}
                   </>
                 </div>
 

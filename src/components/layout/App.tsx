@@ -8,6 +8,11 @@ import { useState } from "react";
 import { CreatedUser } from "../../pages/CreatedUser";
 import { Toaster } from "sonner";
 import { UsersView } from "../../pages/UsersView";
+import { CustomersView } from "../../pages/CustomersView";
+import CreateCustomersView from "../../pages/CreateCustomersView";
+import CreateVehicleView from "../../pages/CreateVehicle";
+import AppointmentsListPage from "../../pages/ReservationView";
+import CreateAppointmentView from "../../pages/AppointmensView";
 
 export const App = () => {
   const [links, setLinks] = useState("dashboard");
@@ -17,6 +22,8 @@ export const App = () => {
     retry: 2,
     refetchOnWindowFocus: false,
   });
+
+  // console.log(data);
 
   if (isLoading) return "Cargando...";
 
@@ -32,6 +39,11 @@ export const App = () => {
           {links === "dashboard" && <Dashboard />}
           {links === "createUser" && <CreatedUser />}
           {links === "users" && <UsersView />}
+          {links === "customers" && <CustomersView />}
+          {links === "createCustomer" && <CreateCustomersView />}
+          {links === "createVehicle" && <CreateVehicleView />}
+          {links === "appointments" && <CreateAppointmentView />}
+          {links === "allReservations" && <AppointmentsListPage />}
         </div>
       </div>
       <Toaster richColors position="top-right" />
